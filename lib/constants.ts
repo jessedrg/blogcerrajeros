@@ -1,0 +1,6 @@
+export const SITE_NAME = "Blog Cerrajeros"
+export const SITE_DOMAIN = "blogcerrajeros.com"
+export const BASE_URL = "https://www.blogcerrajeros.com"
+export const LAST_UPDATED = "2026-04-10"
+export const PHONE = "+34900433139"
+export const PHONE_DISPLAY = "900 433 139"
